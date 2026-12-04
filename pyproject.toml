@@ -1,0 +1,8 @@
+[project]
+name = "test-mcp"
+version = "0.1.0"
+description = "Simple MCP App starter demo for Antigravity"
+requires-python = ">=3.11"
+dependencies = [
+    "mcp>=1.6.0",
+]
